@@ -1,6 +1,6 @@
 # LocalSend
 
-forked from mera/localsend,Fixed the issue where the file picker automatically quits a few seconds after opening.
+forked from mera/localsend,fixed the issue where the file picker automatically quits a few seconds after opening.
 
 Send and receive files, folders and text with [LocalSend](https://localsend.org) devices on your network, straight
 from the Noctalia bar. It talks the LocalSend v2 protocol, so it works with the LocalSend apps on Android, iOS,
